@@ -8,6 +8,7 @@ Current hardware requirements include the following:
 - Processor
 - Programmer (allows us to program our chips from the computer)
 - Accelerometers [x2] + Gyroscope [x1]
+- Battery (power source) and cable
 - Something for finger touch macro logic (no idea yet)
 - A wired serial communication interface to connect to the board in the case that the wireless gets sketchy
 
@@ -23,4 +24,4 @@ Current hardware requirements include the following:
 
 ### Notes
 
-Look into UART
+Think about how touch will work.
