@@ -3,7 +3,6 @@ Welcome to the GestureGloveCapstone wiki!
 ## Hardware Requirements
 
 Current hardware requirements include the following:
-
     - Transmitter / Receiver pair
     - Processor
     - Programmer (allows us to program our chips from the computer)
