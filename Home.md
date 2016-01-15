@@ -20,3 +20,7 @@ Current hardware requirements include the following:
 - RobotShop
     - PicAxe-14M2
     - PicAxe-x2
+
+### Notes
+
+Look into UART
