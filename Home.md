@@ -3,12 +3,13 @@ Welcome to the GestureGloveCapstone wiki!
 ## Hardware Requirements
 
 Current hardware requirements include the following:
-    - Transmitter / Receiver pair
-    - Processor
-    - Programmer (allows us to program our chips from the computer)
-    - Accelerometers + Gyroscope
-    - Something for finger touch macro logic (no idea yet)
-    - A wired serial communication interface to connect to the board in the case that the wireless gets sketchy
+
+- Transmitter / Receiver pair
+- Processor
+- Programmer (allows us to program our chips from the computer)
+- Accelerometers (2) + Gyroscope (1)
+- Something for finger touch macro logic (no idea yet)
+- A wired serial communication interface to connect to the board in the case that the wireless gets sketchy
 
 ### Transmitter / Receivers
 
